@@ -1,0 +1,20 @@
+{
+  "name": "Мій сайт",
+  "short_name": "Мій сайт",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://githubassets.com",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://githubassets.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
