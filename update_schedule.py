@@ -38,7 +38,7 @@ QUEUES = [
     "4.1", "4.2", "5.1", "5.2", "6.1", "6.2",
 ]
 
-MAX_DAYS_HISTORY = 3
+MAX_DAYS_HISTORY = 2
 EMERGENCY_LOOKBACK_HOURS = 18
 
 EMERGENCY_ACTIVE_RE = re.compile(
